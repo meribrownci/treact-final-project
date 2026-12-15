@@ -1217,6 +1217,10 @@ footer {
     cursor: pointer;
 }
 
+.footer__column--link:hover::after {
+    opacity: 1;
+}
+
 .footer__column--link::after {
     content: "";
     position: absolute;
